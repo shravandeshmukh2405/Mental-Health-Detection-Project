@@ -1,0 +1,1563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Mental Health Prediction System using Machine Learning"
+    >
+
+    <title>Mental Health Prediction | ML System</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- =====================================================
+         BACKGROUND
+         ===================================================== -->
+
+    <div class="background-grid"></div>
+
+
+    <!-- =====================================================
+         NAVIGATION
+         ===================================================== -->
+
+    <header class="topbar">
+
+        <div class="brand">
+
+            <div class="brand-mark">
+                MH
+            </div>
+
+            <div>
+                <strong>MindPredict</strong>
+                <span>ML Mental Health Prediction</span>
+            </div>
+
+        </div>
+
+
+        <div class="status-pill">
+
+            <span></span>
+
+            Model Ready
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+         ===================================================== -->
+
+    <main class="shell">
+
+
+        <!-- =================================================
+             HERO
+             ================================================= -->
+
+        <section class="hero">
+
+            <div>
+
+                <span class="kicker">
+                    MACHINE LEARNING • MENTAL HEALTH ANALYTICS
+                </span>
+
+
+                <h1>
+                    Understand your
+                    <span>mental wellbeing.</span>
+                </h1>
+
+
+                <p>
+                    Provide information about your daily habits,
+                    academic routine, social media usage and
+                    stress level. Our trained machine learning
+                    model will generate a predicted mental health
+                    score.
+                </p>
+
+            </div>
+
+
+            <div class="hero-badge">
+
+                <div class="badge-number">
+                    ML
+                </div>
+
+                <div>
+                    Predictive<br>
+                    Analytics
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             PREDICTION FORM
+             ================================================= -->
+
+        <section class="card form-card">
+
+
+            <!-- FORM HEADER -->
+
+            <div class="card-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        ASSESSMENT
+                    </span>
+
+                    <h2>
+                        Student Information
+                    </h2>
+
+                </div>
+
+
+                <div class="step-count">
+                    12 INPUTS
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 FORM
+                 ================================================= -->
+
+            <form id="prediction-form">
+
+
+                <!-- =================================================
+                     SECTION 01 — PERSONAL INFORMATION
+                     ================================================= -->
+
+                <div class="form-section">
+
+                    <div class="section-title">
+
+                        <span>
+                            01
+                        </span>
+
+                        <div>
+
+                            <b>
+                                Personal Information
+                            </b>
+
+                            <small>
+                                Basic demographic information
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="field-grid three">
+
+
+                        <!-- AGE -->
+
+                        <div class="field">
+
+                            <label for="age">
+                                Age
+                            </label>
+
+                            <input
+                                type="number"
+                                id="age"
+                                name="age"
+                                min="10"
+                                max="100"
+                                placeholder="Enter age"
+                                required
+                            >
+
+                            <small class="field-note">
+                                Age must be between 10 and 100
+                            </small>
+
+                            <span class="error-msg">
+                                Please enter a valid age.
+                            </span>
+
+                        </div>
+
+
+
+                        <!-- GENDER -->
+
+                        <div class="field">
+
+                            <label for="gender">
+                                Gender
+                            </label>
+
+                            <select
+                                id="gender"
+                                name="gender"
+                                required
+                            >
+
+                                <option value="">
+                                    Select gender
+                                </option>
+
+                                <option value="Male">
+                                    Male
+                                </option>
+
+                                <option value="Female">
+                                    Female
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <!-- COUNTRY -->
+
+                        <div class="field">
+
+                            <label for="country">
+                                Country
+                            </label>
+
+                            <select
+                                id="country"
+                                name="country"
+                                required
+                            >
+
+                                <option value="">
+                                    Select country
+                                </option>
+
+                                <option value="India">
+                                    India
+                                </option>
+
+                                <option value="USA">
+                                    USA
+                                </option>
+
+                                <option value="Canada">
+                                    Canada
+                                </option>
+
+                                <option value="Australia">
+                                    Australia
+                                </option>
+
+                                <option value="UK">
+                                    UK
+                                </option>
+
+                                <option value="Germany">
+                                    Germany
+                                </option>
+
+                                <option value="Mexico">
+                                    Mexico
+                                </option>
+
+                                <option value="Turkey">
+                                    Turkey
+                                </option>
+
+                                <option value="France">
+                                    France
+                                </option>
+
+                                <option value="Other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     SECTION 02 — ACADEMIC & SOCIAL MEDIA
+                     ================================================= -->
+
+                <div class="form-section">
+
+                    <div class="section-title">
+
+                        <span>
+                            02
+                        </span>
+
+                        <div>
+
+                            <b>
+                                Academic & Social Media
+                            </b>
+
+                            <small>
+                                Education and digital behaviour
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="field-grid three">
+
+
+                        <!-- ACADEMIC LEVEL -->
+
+                        <div class="field">
+
+                            <label for="academic_level">
+                                Academic Level
+                            </label>
+
+                            <select
+                                id="academic_level"
+                                name="academic_level"
+                                required
+                            >
+
+                                <option value="">
+                                    Select academic level
+                                </option>
+
+                                <option value="Undergraduate">
+                                    Undergraduate
+                                </option>
+
+                                <option value="Graduate">
+                                    Graduate
+                                </option>
+
+                                <option value="High School">
+                                    High School
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <!-- PLATFORM -->
+
+                        <div class="field">
+
+                            <label for="most_used_platform">
+                                Most Used Platform
+                            </label>
+
+                            <select
+                                id="most_used_platform"
+                                name="most_used_platform"
+                                required
+                            >
+
+                                <option value="">
+                                    Select platform
+                                </option>
+
+                                <option value="Facebook">
+                                    Facebook
+                                </option>
+
+                                <option value="LinkedIn">
+                                    LinkedIn
+                                </option>
+
+                                <option value="Instagram">
+                                    Instagram
+                                </option>
+
+                                <option value="Snapchat">
+                                    Snapchat
+                                </option>
+
+                                <option value="Twitter">
+                                    Twitter
+                                </option>
+
+                                <option value="YouTube">
+                                    YouTube
+                                </option>
+
+                                <option value="TikTok">
+                                    TikTok
+                                </option>
+
+                                <option value="LINE">
+                                    LINE
+                                </option>
+
+                                <option value="KakaoTalk">
+                                    KakaoTalk
+                                </option>
+
+                                <option value="VKontakte">
+                                    VKontakte
+                                </option>
+
+                                <option value="WhatsApp">
+                                    WhatsApp
+                                </option>
+
+                                <option value="WeChat">
+                                    WeChat
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <!-- PURPOSE -->
+
+                        <div class="field">
+
+                            <label for="purpose_of_use">
+                                Purpose of Use
+                            </label>
+
+                            <select
+                                id="purpose_of_use"
+                                name="purpose_of_use"
+                                required
+                            >
+
+                                <option value="">
+                                    Select purpose
+                                </option>
+
+                                <option value="Networking">
+                                    Networking
+                                </option>
+
+                                <option value="Education">
+                                    Education
+                                </option>
+
+                                <option value="Entertainment">
+                                    Entertainment
+                                </option>
+
+                                <option value="News">
+                                    News
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     SECTION 03 — DAILY HABITS
+                     ================================================= -->
+
+                <div class="form-section">
+
+                    <div class="section-title">
+
+                        <span>
+                            03
+                        </span>
+
+                        <div>
+
+                            <b>
+                                Daily Habits & Routine
+                            </b>
+
+                            <small>
+                                Lifestyle and digital activity
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="field-grid three">
+
+
+                        <!-- DAILY USAGE -->
+
+                        <div class="field">
+
+                            <label for="avg_daily_usage_hours">
+                                Average Daily Usage
+                            </label>
+
+                            <div class="input-unit">
+
+                                <input
+                                    type="number"
+                                    id="avg_daily_usage_hours"
+                                    name="avg_daily_usage_hours"
+                                    min="0"
+                                    max="24"
+                                    step="0.1"
+                                    placeholder="0.0"
+                                    required
+                                >
+
+                                <span>
+                                    hrs
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- DAILY UNLOCKS -->
+
+                        <div class="field">
+
+                            <label for="daily_unlocks">
+                                Daily Phone Unlocks
+                            </label>
+
+                            <div class="input-unit">
+
+                                <input
+                                    type="number"
+                                    id="daily_unlocks"
+                                    name="daily_unlocks"
+                                    min="0"
+                                    placeholder="0"
+                                    required
+                                >
+
+                                <span>
+                                    /day
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- STUDY HOURS -->
+
+                        <div class="field">
+
+                            <label for="study_hours">
+                                Study Hours
+                            </label>
+
+                            <div class="input-unit">
+
+                                <input
+                                    type="number"
+                                    id="study_hours"
+                                    name="study_hours"
+                                    min="0"
+                                    max="24"
+                                    step="0.1"
+                                    placeholder="0.0"
+                                    required
+                                >
+
+                                <span>
+                                    hrs
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- PHYSICAL ACTIVITY -->
+
+                        <div class="field">
+
+                            <label for="physical_activity_hours">
+                                Physical Activity
+                            </label>
+
+                            <div class="input-unit">
+
+                                <input
+                                    type="number"
+                                    id="physical_activity_hours"
+                                    name="physical_activity_hours"
+                                    min="0"
+                                    max="24"
+                                    step="0.1"
+                                    placeholder="0.0"
+                                    required
+                                >
+
+                                <span>
+                                    hrs
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- SLEEP -->
+
+                        <div class="field">
+
+                            <label for="sleep_hours_per_night">
+                                Sleep Per Night
+                            </label>
+
+                            <div class="input-unit">
+
+                                <input
+                                    type="number"
+                                    id="sleep_hours_per_night"
+                                    name="sleep_hours_per_night"
+                                    min="0"
+                                    max="24"
+                                    step="0.1"
+                                    placeholder="0.0"
+                                    required
+                                >
+
+                                <span>
+                                    hrs
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     SECTION 04 — STRESS
+                     ================================================= -->
+
+                <div class="form-section">
+
+                    <div class="section-title">
+
+                        <span>
+                            04
+                        </span>
+
+                        <div>
+
+                            <b>
+                                Stress Level
+                            </b>
+
+                            <small>
+                                Select your current stress level
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="stress-options">
+
+
+                        <button
+                            type="button"
+                            data-value="Low"
+                        >
+                            Low
+                        </button>
+
+
+                        <button
+                            type="button"
+                            data-value="Medium"
+                        >
+                            Medium
+                        </button>
+
+
+                        <button
+                            type="button"
+                            data-value="High"
+                        >
+                            High
+                        </button>
+
+
+                        <button
+                            type="button"
+                            data-value="Very High"
+                        >
+                            Very High
+                        </button>
+
+
+                    </div>
+
+
+                    <input
+                        type="hidden"
+                        id="stress_level"
+                        name="stress_level"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- =================================================
+                     FORM ACTION
+                     ================================================= -->
+
+                <div class="form-actions">
+
+                    <p>
+
+                        <b>Note:</b>
+                        This prediction is generated by a
+                        machine learning model and is intended
+                        for educational purposes.
+
+                    </p>
+
+
+                    <button
+                        type="submit"
+                        class="primary-btn"
+                        id="predict-btn"
+                    >
+
+                        <span class="button-text">
+                            Run Prediction
+                        </span>
+
+                        <span class="spinner"></span>
+
+                        <span class="arrow">
+                            →
+                        </span>
+
+                    </button>
+
+                </div>
+
+
+            </form>
+
+        </section>
+
+
+
+        <!-- =================================================
+             MODEL OUTPUT — BOTTOM HORIZONTAL
+             ================================================= -->
+
+        <section
+            class="model-output"
+            id="model-output"
+        >
+
+
+            <!-- OUTPUT HEADER -->
+
+            <div class="output-header">
+
+                <div>
+
+                    <span class="section-label">
+                        MODEL OUTPUT
+                    </span>
+
+                    <h2>
+                        Prediction Summary
+                    </h2>
+
+                </div>
+
+
+                <div class="live-dot">
+
+                    <span></span>
+
+                    Model Online
+
+                </div>
+
+            </div>
+
+
+
+            <!-- OUTPUT CONTENT -->
+
+            <div class="output-content">
+
+
+                <!-- =============================================
+                     SCORE
+                     ============================================= -->
+
+                <div class="output-score">
+
+                    <div
+                        class="score-ring"
+                        id="score-ring"
+                        style="--score: 0%;"
+                    >
+
+                        <div>
+
+                            <strong id="score-number">
+                                —
+                            </strong>
+
+                            <span>
+                                /10
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =============================================
+                     PREDICTION INFORMATION
+                     ============================================= -->
+
+                <div class="output-info">
+
+                    <span class="output-label">
+                        PREDICTED MENTAL HEALTH SCORE
+                    </span>
+
+
+                    <h3 id="score-band">
+                        Awaiting prediction
+                    </h3>
+
+
+                    <p id="score-context">
+                        Complete the assessment and run the
+                        model to see your predicted mental
+                        health score.
+                    </p>
+
+                </div>
+
+
+
+                <!-- =============================================
+                     MODEL DETAILS
+                     ============================================= -->
+
+                <div class="output-meta">
+
+
+                    <div>
+
+                        <span>
+                            MODEL
+                        </span>
+
+                        <b id="model-name">
+                            Mental Health ML
+                        </b>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            SCORE RANGE
+                        </span>
+
+                        <b>
+                            0 — 10
+                        </b>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            STATUS
+                        </span>
+
+                        <b id="model-status">
+                            Ready
+                        </b>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =============================================
+                     RESET
+                     ============================================= -->
+
+                <div class="output-action">
+
+                    <button
+                        type="button"
+                        class="secondary-btn"
+                        id="reset-btn"
+                    >
+                        New Prediction
+                    </button>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- OUTPUT FOOTER -->
+
+            <div class="result-footer">
+
+                Prediction generated using the trained
+                Mental Health Machine Learning Model.
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+         ===================================================== -->
+
+    <footer>
+
+        MindPredict
+
+        <span>•</span>
+
+        Machine Learning Mental Health Prediction
+
+        <span>•</span>
+
+        Academic Project
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+         ===================================================== -->
+
+    <script>
+
+        /*
+        ========================================================
+        API CONFIGURATION
+        ========================================================
+        */
+
+        const API_URL = "http://127.0.0.1:8000/predict";
+
+
+        /*
+        ========================================================
+        ELEMENTS
+        ========================================================
+        */
+
+        const form =
+            document.getElementById("prediction-form");
+
+        const predictButton =
+            document.getElementById("predict-btn");
+
+        const resetButton =
+            document.getElementById("reset-btn");
+
+        const stressInput =
+            document.getElementById("stress_level");
+
+        const scoreNumber =
+            document.getElementById("score-number");
+
+        const scoreBand =
+            document.getElementById("score-band");
+
+        const scoreContext =
+            document.getElementById("score-context");
+
+        const scoreRing =
+            document.getElementById("score-ring");
+
+        const modelStatus =
+            document.getElementById("model-status");
+
+
+        /*
+        ========================================================
+        STRESS BUTTONS
+        ========================================================
+        */
+
+        const stressButtons =
+            document.querySelectorAll(
+                ".stress-options button"
+            );
+
+
+        stressButtons.forEach(button => {
+
+            button.addEventListener(
+                "click",
+                () => {
+
+                    stressButtons.forEach(btn => {
+                        btn.classList.remove("active");
+                    });
+
+
+                    button.classList.add("active");
+
+
+                    stressInput.value =
+                        button.dataset.value;
+
+                }
+            );
+
+        });
+
+
+        /*
+        ========================================================
+        SCORE INTERPRETATION
+        ========================================================
+        */
+
+        function getScoreDescription(score) {
+
+            if (score < 3) {
+
+                return {
+                    title: "Lower Wellness Score",
+                    description:
+                        "The predicted score indicates a lower level of mental wellbeing based on the information provided."
+                };
+
+            }
+
+
+            if (score < 7) {
+
+                return {
+                    title: "Moderate Wellness",
+                    description:
+                        "The model predicts a moderate mental health score based on the submitted lifestyle and behavioural information."
+                };
+
+            }
+
+
+            if (score < 8) {
+
+                return {
+                    title: "Good Wellness",
+                    description:
+                        "The predicted score indicates relatively good mental wellbeing based on the submitted information."
+                };
+
+            }
+
+
+            if (score < 9) {
+
+                return {
+                    title: "Strong Wellness",
+                    description:
+                        "The model predicts a relatively strong mental health score based on the information provided."
+                };
+
+            }
+
+
+            return {
+                title: "Very Strong Wellness",
+                description:
+                    "The predicted score is in the higher range based on the submitted information."
+            };
+
+        }
+
+
+        /*
+        ========================================================
+        FORM SUBMISSION
+        ========================================================
+        */
+
+        form.addEventListener(
+            "submit",
+            async function(event) {
+
+                event.preventDefault();
+
+
+                /*
+                Check stress
+                */
+
+                if (!stressInput.value) {
+
+                    alert(
+                        "Please select your stress level."
+                    );
+
+                    return;
+
+                }
+
+
+                /*
+                Disable button
+                */
+
+                predictButton.disabled = true;
+
+                predictButton.classList.add("loading");
+
+
+                const buttonText =
+                    predictButton.querySelector(
+                        ".button-text"
+                    );
+
+                buttonText.textContent =
+                    "Predicting...";
+
+
+                modelStatus.textContent =
+                    "Processing";
+
+
+                /*
+                ====================================================
+                CREATE JSON FOR FASTAPI
+                ====================================================
+                */
+
+                const data = {
+
+                    age: Number(
+                        document.getElementById("age").value
+                    ),
+
+                    gender:
+                        document.getElementById(
+                            "gender"
+                        ).value,
+
+                    country:
+                        document.getElementById(
+                            "country"
+                        ).value,
+
+                    academic_level:
+                        document.getElementById(
+                            "academic_level"
+                        ).value,
+
+                    most_used_platform:
+                        document.getElementById(
+                            "most_used_platform"
+                        ).value,
+
+                    purpose_of_use:
+                        document.getElementById(
+                            "purpose_of_use"
+                        ).value,
+
+                    avg_daily_usage_hours:
+                        Number(
+                            document.getElementById(
+                                "avg_daily_usage_hours"
+                            ).value
+                        ),
+
+                    daily_unlocks:
+                        Number(
+                            document.getElementById(
+                                "daily_unlocks"
+                            ).value
+                        ),
+
+                    study_hours:
+                        Number(
+                            document.getElementById(
+                                "study_hours"
+                            ).value
+                        ),
+
+                    physical_activity_hours:
+                        Number(
+                            document.getElementById(
+                                "physical_activity_hours"
+                            ).value
+                        ),
+
+                    sleep_hours_per_night:
+                        Number(
+                            document.getElementById(
+                                "sleep_hours_per_night"
+                            ).value
+                        ),
+
+                    stress_level:
+                        stressInput.value
+
+                };
+
+
+                /*
+                ====================================================
+                SEND REQUEST TO FASTAPI
+                ====================================================
+                */
+
+                try {
+
+                    const response =
+                        await fetch(
+                            API_URL,
+                            {
+                                method: "POST",
+
+                                headers: {
+                                    "Content-Type":
+                                        "application/json"
+                                },
+
+                                body:
+                                    JSON.stringify(data)
+                            }
+                        );
+
+
+                    /*
+                    Handle API error
+                    */
+
+                    if (!response.ok) {
+
+                        const errorData =
+                            await response.json();
+
+                        console.error(
+                            "API Error:",
+                            errorData
+                        );
+
+                        throw new Error(
+                            "Prediction request failed."
+                        );
+
+                    }
+
+
+                    /*
+                    Get response
+                    */
+
+                    const result =
+                        await response.json();
+
+
+                    console.log(
+                        "Prediction:",
+                        result
+                    );
+
+
+                    /*
+                    =================================================
+                    DISPLAY RESULT
+                    =================================================
+                    */
+
+                    const score =
+                        Number(
+                            result.predicted_mental_health_score
+                        );
+
+
+                    /*
+                    Display number
+                    */
+
+                    scoreNumber.textContent =
+                        score.toFixed(2);
+
+
+                    /*
+                    Score ring
+                    */
+
+                    const percentage =
+                        Math.max(
+                            0,
+                            Math.min(
+                                100,
+                                (score / 10) * 100
+                            )
+                        );
+
+
+                    scoreRing.style
+                        .setProperty(
+                            "--score",
+                            `${percentage}%`
+                        );
+
+
+                    /*
+                    Score interpretation
+                    */
+
+                    const interpretation =
+                        getScoreDescription(
+                            score
+                        );
+
+
+                    scoreBand.textContent =
+                        interpretation.title;
+
+
+                    scoreContext.textContent =
+                        interpretation.description;
+
+
+                    /*
+                    Status
+                    */
+
+                    modelStatus.textContent =
+                        "Complete";
+
+
+                    /*
+                    Scroll to result
+                    */
+
+                    document
+                        .getElementById(
+                            "model-output"
+                        )
+                        .scrollIntoView({
+                            behavior: "smooth",
+                            block: "center"
+                        });
+
+                }
+
+
+                catch(error) {
+
+                    console.error(
+                        error
+                    );
+
+
+                    modelStatus.textContent =
+                        "Error";
+
+
+                    scoreBand.textContent =
+                        "Prediction Failed";
+
+
+                    scoreContext.textContent =
+                        "Unable to connect to the prediction server. Make sure your FastAPI server is running on port 8000.";
+
+
+                    scoreNumber.textContent =
+                        "—";
+
+
+                    scoreRing.style
+                        .setProperty(
+                            "--score",
+                            "0%"
+                        );
+
+                }
+
+
+                finally {
+
+                    predictButton.disabled =
+                        false;
+
+                    predictButton.classList
+                        .remove("loading");
+
+                    buttonText.textContent =
+                        "Run Prediction";
+
+                }
+
+            }
+        );
+
+
+        /*
+        ========================================================
+        RESET
+        ========================================================
+        */
+
+        resetButton.addEventListener(
+            "click",
+            function() {
+
+                /*
+                Reset form
+                */
+
+                form.reset();
+
+
+                /*
+                Reset stress buttons
+                */
+
+                stressButtons.forEach(button => {
+
+                    button.classList.remove(
+                        "active"
+                    );
+
+                });
+
+
+                stressInput.value = "";
+
+
+                /*
+                Reset result
+                */
+
+                scoreNumber.textContent =
+                    "—";
+
+
+                scoreBand.textContent =
+                    "Awaiting prediction";
+
+
+                scoreContext.textContent =
+                    "Complete the assessment and run the model to see your predicted mental health score.";
+
+
+                scoreRing.style
+                    .setProperty(
+                        "--score",
+                        "0%"
+                    );
+
+
+                modelStatus.textContent =
+                    "Ready";
+
+
+                /*
+                Scroll to form
+                */
+
+                form.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+
+            }
+        );
+
+    </script>
+
+</body>
+
+</html>
